@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MATRIXMATE — Group 9's Linear Algebra Solver Suite.">
+  <title>MATRIXMATE | Linear Algebra Solver </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Toggle sidebar" title="Toggle sidebar">
+        <span class="hamburger"></span>
+      </button>
+      <a class="brand" href="#" data-page="home" aria-label="MATRIXMATE home">
+        <img src="assets/matrixmate-emblem.webp" alt="MATRIXMATE emblem" class="brand-emblem">
+        <img src="assets/matrixmate-wordmark.webp" alt="MATRIXMATE" class="brand-wordmark-image">
+      </a>
+      <div class="topbar-right">
+        <label class="mode-switcher" for="displayModeSelect">
+          <span>Output</span>
+          <select id="displayModeSelect" aria-label="Number output format">
+            <option value="fraction">Fractions</option>
+            <option value="decimal">Decimals</option>
+          </select>
+        </label>
+        <span class="course-chip"><span class="status-dot"></span> GROUP 9 · BSIT 2-2N</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-inner">
+          <nav class="navigation" aria-label="Main navigation">
+            <button class="nav-item active" data-page="home">
+              <span class="nav-icon">⌂</span><span class="nav-text">Home</span>
+            </button>
+            <button class="nav-item" data-page="matrix">
+              <span class="nav-icon">▦</span><span class="nav-text">Matrix Operations</span>
+            </button>
+            <button class="nav-item" data-page="determinants">
+              <span class="nav-icon">▤</span><span class="nav-text">Determinants &amp; Inverses</span>
+            </button>
+            <button class="nav-item" data-page="elimination">
+              <span class="nav-icon">⇄</span><span class="nav-text">Gaussian Elimination</span>
+            </button>
+            <button class="nav-item" data-page="systems">
+              <span class="nav-icon">ƒ</span><span class="nav-text">Linear System Solver</span>
+            </button>
+            <button class="nav-item" data-page="applications">
+              <span class="nav-icon">↗</span><span class="nav-text">2D Vector Operations</span>
+            </button>
+            <button class="nav-item" data-page="about">
+              <span class="nav-icon">ⓘ</span><span class="nav-text">About the Project</span>
+            </button>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent">
+        <section class="page-view active" id="page-home">
+          <div class="home-brand-panel">
+            <img src="assets/matrixmate-home-emblem.webp" alt="MATRIXMATE hexagon emblem" class="home-emblem">
+            <img src="assets/matrixmate-wordmark.webp" alt="MATRIXMATE" class="home-wordmark">
+          </div>
+
+          <div class="section-heading">
+            <div><h2>Mathematical Tools</h2></div>
+          </div>
+
+          <div class="tool-grid">
+            <button class="tool-card" data-page="matrix">
+              <span class="tool-icon teal">▦</span><span class="tool-arrow">↗</span>
+              <strong>Matrix Operations</strong>
+              <span class="tool-description">Add, subtract, multiply, transpose, and scale matrices up to 8×8 with exact fractions and step-by-step work.</span>
+            </button>
+            <button class="tool-card" data-page="determinants">
+              <span class="tool-icon pink">▤</span><span class="tool-arrow">↗</span>
+              <strong>Determinants &amp; Inverses</strong>
+              <span class="tool-description">Find exact determinants via row reduction and compute matrix inverses using Gauss-Jordan elimination.</span>
+            </button>
+            <button class="tool-card" data-page="elimination">
+              <span class="tool-icon purple">⇄</span><span class="tool-arrow">↗</span>
+              <strong>Gaussian Elimination</strong>
+              <span class="tool-description">Reduce matrices step by step to Row Echelon Form (REF) or Reduced Row Echelon Form (RREF).</span>
+            </button>
+            <button class="tool-card" data-page="systems">
+              <span class="tool-icon teal">ƒ</span><span class="tool-arrow">↗</span>
+              <strong>Linear System Solver</strong>
+              <span class="tool-description">Solve systems of linear equations using Gaussian REF with back-substitution or Gauss-Jordan RREF.</span>
+            </button>
+            <button class="tool-card wide-card" data-page="applications">
+              <span class="tool-icon pink">↗</span><span class="tool-arrow">↗</span>
+              <strong>2D Vector Operations</strong>
+              <span class="tool-description">Perform vector addition, subtraction, scalar multiplication, dot product, and magnitude with exact fractions and step-by-step explanations.</span>
+            </button>
+          </div>
+
+          <section class="group-section">
+            <div class="section-heading group-heading">
+              <div><h2>Meet Group 9</h2></div>
+              <span class="group-tag">BSIT 2-2N</span>
+            </div>
+            <div class="group-card">
+              <div class="member-grid">
+                <div class="member"><span class="member-number">01</span><span>Santos, John Andrei</span></div>
+                <div class="member"><span class="member-number">02</span><span>Soner, Mai Rich Neal</span></div>
+                <div class="member"><span class="member-number">03</span><span>Palermo, Jaira</span></div>
+                <div class="member"><span class="member-number">04</span><span>Aninipot, Clezandra Mae</span></div>
+                <div class="member"><span class="member-number">05</span><span>Rosalia, Jade Marco</span></div>
+                <div class="member"><span class="member-number">06</span><span>Moneda, Kenjie</span></div>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="page-view matrix-page" id="page-matrix">
+          <div class="page-kicker">MATRIXMATE / CALCULATOR</div><h1>Matrix Operations</h1>
+
+          <div class="matrix-workspace">
+            <div class="matrix-input-card" id="matrixACard">
+              <div class="matrix-card-heading"><div><span class="matrix-index">A</span><h2>Matrix A</h2></div><span class="matrix-dimension-label" id="matrixADimension">2 × 2</span></div>
+              <div class="matrix-size-controls"><span>Size</span>
+                <label>Rows <span class="stepper"><button type="button" data-size="aRows" data-step="-1">−</button><input type="number" id="aRows" min="1" max="8" value="2"><button type="button" data-size="aRows" data-step="1">+</button></span></label>
+                <label>Columns <span class="stepper"><button type="button" data-size="aCols" data-step="-1">−</button><input type="number" id="aCols" min="1" max="8" value="2"><button type="button" data-size="aCols" data-step="1">+</button></span></label>
+                <button class="matrix-clear-button" type="button" data-clear-matrix="A">Reset</button>
+              </div>
+              <div class="matrix-entry-wrap"><span class="matrix-parenthesis open-paren"></span><div class="matrix-grid" id="matrixAGrid" aria-label="Matrix A entries"></div><span class="matrix-parenthesis close-paren"></span></div>
+            </div>
+            <div class="matrix-input-card" id="matrixBCard">
+              <div class="matrix-card-heading"><div><span class="matrix-index pink-index">B</span><h2>Matrix B</h2></div><span class="matrix-dimension-label" id="matrixBDimension">2 × 2</span></div>
+              <div class="matrix-size-controls"><span>Size</span>
+                <label>Rows <span class="stepper"><button type="button" data-size="bRows" data-step="-1">−</button><input type="number" id="bRows" min="1" max="8" value="2"><button type="button" data-size="bRows" data-step="1">+</button></span></label>
+                <label>Columns <span class="stepper"><button type="button" data-size="bCols" data-step="-1">−</button><input type="number" id="bCols" min="1" max="8" value="2"><button type="button" data-size="bCols" data-step="1">+</button></span></label>
+                <button class="matrix-clear-button" type="button" data-clear-matrix="B">Reset</button>
+              </div>
+              <div class="matrix-entry-wrap"><span class="matrix-parenthesis open-paren"></span><div class="matrix-grid" id="matrixBGrid" aria-label="Matrix B entries"></div><span class="matrix-parenthesis close-paren"></span></div>
+            </div>
+          </div>
+
+          <div class="operation-panel">
+            <div class="operation-heading"><h2>Operation</h2></div>
+            <div class="operation-controls">
+              <label class="operation-field" aria-label="Choose an operation">
+                <select id="matrixOperation">
+                  <option value="add">Matrix Addition (A + B)</option>
+                  <option value="subtract">Matrix Subtraction (A − B)</option>
+                  <option value="multiply">Matrix Multiplication (A × B)</option>
+                  <option value="transposeA">Transpose of A (Aᵀ)</option>
+                  <option value="transposeB">Transpose of B (Bᵀ)</option>
+                  <option value="scalarA">Scalar Multiplication (kA)</option>
+                  <option value="scalarB">Scalar Multiplication (kB)</option>
+                </select>
+              </label>
+              <label class="operation-field scalar-field" id="scalarField" hidden>Scalar value (k)
+                <input type="text" id="scalarValue" value="2">
+              </label>
+              <button class="primary-button calculate-button" id="calculateMatrix" type="button">Calculate <span>→</span></button>
+            </div>
+            <p class="input-hint" id="operationHint"></p>
+          </div>
+
+          <div class="matrix-error" id="matrixError" role="alert" aria-live="assertive" hidden></div>
+          <section class="calculation-history-section">
+            <div class="history-heading"><h2>Calculations</h2><button class="secondary-button" id="clearHistory" type="button">Clear all</button></div>
+            <div id="calculationHistory" class="calculation-history" aria-live="polite"><div class="history-empty">Your calculations will appear here.</div></div>
+          </section>
+        </section>
+
+        <section class="page-view matrix-page" id="page-determinants">
+          <div class="page-kicker">CALCULATORS / DETERMINANTS &amp; INVERSES</div><h1>Determinants &amp; Inverses</h1>
+          <div class="matrix-workspace">
+            <div class="matrix-input-card">
+              <div class="matrix-card-heading"><div><span class="matrix-index pink-index">A</span><h2>Square Matrix A</h2></div><span class="matrix-dimension-label" id="detDim">3 × 3</span></div>
+              <div class="matrix-size-controls"><span>Size</span>
+                <label>Order <span class="stepper"><button type="button" data-adv-size="detN" data-step="-1">−</button><input id="detN" type="number" min="1" max="8" value="3"><button type="button" data-adv-size="detN" data-step="1">+</button></span></label>
+                <button class="matrix-clear-button" type="button" data-adv-reset="detGrid">Reset</button>
+              </div>
+              <div class="matrix-entry-wrap"><span class="matrix-parenthesis open-paren"></span><div class="matrix-grid" id="detGrid"></div><span class="matrix-parenthesis close-paren"></span></div>
+            </div>
+            <div class="operation-panel">
+              <div class="operation-heading"><h2>Choose calculation</h2></div>
+              <div class="operation-controls">
+                <label class="operation-field">
+                  <select id="detOperation">
+                    <option value="det">Determinant |A|</option>
+                    <option value="inverse">Inverse A⁻¹</option>
+                    <option value="both">Determinant and inverse</option>
+                  </select>
+                </label>
+                <button class="primary-button calculate-button" id="detCalculate" type="button">Calculate →</button>
+              </div>
+            </div>
+          </div>
+          <div class="matrix-error" id="detError" role="alert" hidden></div>
+          <section class="calculation-history-section">
+            <div class="history-heading"><h2>Calculations</h2><button class="secondary-button" id="detClearHistory" type="button">Clear all</button></div>
+            <div class="calculation-history" id="detHistory"></div>
+          </section>
+        </section>
+
+        <section class="page-view matrix-page" id="page-elimination">
+          <div class="page-kicker">CALCULATORS / ROW REDUCTION</div><h1>Gaussian &amp; Gauss-Jordan Elimination</h1>
+          <div class="matrix-input-card">
+            <div class="matrix-card-heading"><div><span class="matrix-index">[A]</span><h2>Input matrix</h2></div><span class="matrix-dimension-label" id="elimDim">3 × 3</span></div>
+            <div class="matrix-size-controls"><span>Dimensions</span>
+              <label>Rows <span class="stepper"><button type="button" data-adv-size="elimRows" data-step="-1">−</button><input id="elimRows" type="number" min="1" max="8" value="3"><button type="button" data-adv-size="elimRows" data-step="1">+</button></span></label>
+              <label>Columns <span class="stepper"><button type="button" data-adv-size="elimCols" data-step="-1">−</button><input id="elimCols" type="number" min="1" max="8" value="3"><button type="button" data-adv-size="elimCols" data-step="1">+</button></span></label>
+              <button class="matrix-clear-button" type="button" data-adv-reset="elimGrid">Reset</button>
+            </div>
+            <div class="matrix-entry-wrap"><span class="matrix-parenthesis open-paren"></span><div class="matrix-grid" id="elimGrid"></div><span class="matrix-parenthesis close-paren"></span></div>
+          </div>
+          <div class="operation-panel">
+            <div class="operation-controls">
+              <label class="operation-field">Method
+                <select id="elimMethod">
+                  <option value="gaussian">Gaussian elimination (REF)</option>
+                  <option value="jordan">Gauss-Jordan elimination (RREF)</option>
+                </select>
+              </label>
+              <button class="primary-button calculate-button" id="elimCalculate" type="button">Reduce matrix →</button>
+            </div>
+          </div>
+          <div class="matrix-error" id="elimError" role="alert" hidden></div>
+          <section class="calculation-history-section">
+            <div class="history-heading"><h2>Calculations</h2><button class="secondary-button" id="elimClearHistory" type="button">Clear all</button></div>
+            <div class="calculation-history" id="elimHistory"></div>
+          </section>
+        </section>
+
+        <section class="page-view matrix-page" id="page-systems">
+          <div class="page-kicker">CALCULATORS / LINEAR SYSTEM SOLVER</div><h1>Linear System Solver</h1>
+          <div class="matrix-input-card">
+            <div class="matrix-card-heading"><div><span class="matrix-index">Σ</span><h2>System coefficients and constants</h2></div><span class="matrix-dimension-label" id="sysDim">3 equations · 3 variables</span></div>
+            <div class="matrix-size-controls"><span>System size</span>
+              <label>Equations <span class="stepper"><button type="button" data-adv-size="sysRows" data-step="-1">−</button><input id="sysRows" type="number" min="1" max="8" value="3"><button type="button" data-adv-size="sysRows" data-step="1">+</button></span></label>
+              <label>Variables <span class="stepper"><button type="button" data-adv-size="sysVars" data-step="-1">−</button><input id="sysVars" type="number" min="1" max="8" value="3"><button type="button" data-adv-size="sysVars" data-step="1">+</button></span></label>
+              <button class="matrix-clear-button" type="button" data-adv-reset="sysGrid">Reset</button>
+            </div>
+            <div class="matrix-entry-wrap"><span class="matrix-parenthesis open-paren"></span><div class="matrix-grid" id="sysGrid"></div><span class="matrix-parenthesis close-paren"></span></div>
+            <p class="input-hint" style="display:block;color:#b9c5dc">Enter variable coefficients in the first columns and the right-hand-side constant in the final column.</p>
+          </div>
+          <div class="operation-panel">
+            <div class="operation-controls">
+              <label class="operation-field">Method
+                <select id="sysMethod">
+                  <option value="jordan">Gauss-Jordan elimination</option>
+                  <option value="gaussian">Gaussian elimination</option>
+                </select>
+              </label>
+              <button class="primary-button calculate-button" id="sysCalculate" type="button">Solve system →</button>
+            </div>
+          </div>
+          <div class="matrix-error" id="sysError" role="alert" hidden></div>
+          <section class="calculation-history-section">
+            <div class="history-heading"><h2>Calculations</h2><button class="secondary-button" id="sysClearHistory" type="button">Clear all</button></div>
+            <div class="calculation-history" id="sysHistory"></div>
+          </section>
+        </section>
+
+        <section class="page-view matrix-page" id="page-applications">
+          <div class="page-kicker">APPLICATIONS / VECTORS IN 2D</div>
+          <h1>2D Vector Operations</h1>
+
+          <div class="matrix-workspace">
+            <div class="matrix-input-card">
+              <div class="matrix-card-heading">
+                <div><span class="matrix-index pink-index">V</span><h2>Vector Inputs</h2></div>
+                <div class="xf-preset-bar">
+                  <button type="button" class="matrix-clear-button" id="vecReset">Reset</button>
+                </div>
+              </div>
+
+              <div class="operation-controls" style="margin-top:14px">
+                <label class="operation-field">Choose Vector Operation
+                  <select id="vecOperation">
+                    <option value="add">Vector Addition (u + v)</option>
+                    <option value="subtract">Vector Subtraction (u − v)</option>
+                    <option value="scalar">Scalar Multiplication (k · u)</option>
+                    <option value="dot">Dot Product (u · v)</option>
+                    <option value="magnitude">Magnitude / Length (||u||)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="vec-group-box">
+                <h3 id="vecALabel">Vector u (uₓ, uᵧ)</h3>
+                <div class="app-form-grid">
+                  <label class="operation-field">x-component<input type="text" id="vecUx" placeholder="e.g. 3 or 1/2"></label>
+                  <label class="operation-field">y-component<input type="text" id="vecUy" placeholder="e.g. 4 or -3/2"></label>
+                </div>
+              </div>
+
+              <div class="vec-group-box" id="vecBCard">
+                <h3 id="vecBLabel">Vector v (vₓ, vᵧ)</h3>
+                <div class="app-form-grid">
+                  <label class="operation-field">x-component<input type="text" id="vecVx" placeholder="e.g. 1"></label>
+                  <label class="operation-field">y-component<input type="text" id="vecVy" placeholder="e.g. 2"></label>
+                </div>
+              </div>
+
+              <div class="vec-group-box" id="vecScalarWrap" hidden>
+                <h3>Scalar Multiplier (k)</h3>
+                <div class="app-form-grid">
+                  <label class="operation-field">Scalar k (whole number, decimal, or fraction)<input type="text" id="vecScalar" placeholder="e.g. 2 or -3/4"></label>
+                </div>
+              </div>
+
+              <div style="margin-top:16px">
+                <button type="button" class="primary-button calculate-button" id="vecCalculate">Calculate &amp; Save →</button>
+              </div>
+            </div>
+
+            <div class="matrix-input-card">
+              <div class="matrix-card-heading">
+                <div><span class="matrix-index">↗</span><h2>Coordinate-Axis Preview &amp; Result</h2></div>
+                <span class="matrix-dimension-label">2D Plane (x, y)</span>
+              </div>
+              <div class="xf-canvas-wrap">
+                <svg id="vecCanvas" viewBox="0 0 320 320" class="xf-svg" role="img" aria-label="2D coordinate axis vector arrow visualization"></svg>
+                <div class="xf-legend">
+                  <span><i class="vec-swatch-u"></i> Vector u</span>
+                  <span><i class="vec-swatch-v"></i> Vector v</span>
+                  <span><i class="vec-swatch-r"></i> Result Vector</span>
+                </div>
+              </div>
+              <div class="xf-composite-box" id="vecLiveSummary"></div>
+            </div>
+          </div>
+
+          <div class="matrix-error" id="vecError" role="alert" hidden></div>
+          <section class="calculation-history-section">
+            <div class="history-heading"><h2>Calculations</h2><button class="secondary-button" id="appClearHistory" type="button">Clear all</button></div>
+            <div class="calculation-history" id="appHistory"></div>
+          </section>
+        </section>
+
+        <section class="page-view placeholder-view" id="page-about">
+          <div class="page-kicker">INFORMATION / ABOUT</div><h1>About MATRIXMATE</h1><p class="page-lead">A Group 9 project for Linear Algebra, BSIT 2-2N.</p>
+          <div class="about-card">
+            <h2>Our purpose:</h2>
+            <p>MATRIXMATE is an interactive Linear Algebra Solver created to demonstrate how mathematical concepts can be implemented into a functional web application with clear step-by-step explanations. These includes matrix operations, matrix algebra, determinants and inverses, row reduction, systems of linear equations, and 2D vector operations. </p>
+            <h2>Group Members:</h2>
+            <p>Group 9 · BSIT 2-2N</p>
+            <p>Santos, John Andrei · Soner, Mai Rich Neal · Palermo, Jaira · Aninipot, Clezandra Mae · Rosalia, Jade Marco · Moneda, Kenjie </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div class="mobile-scrim" id="mobileScrim"></div>
+  <script src="js/fraction.js"></script>
+  <script src="js/matrix.js"></script>
+  <script src="js/advanced.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
